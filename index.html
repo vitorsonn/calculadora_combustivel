@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Calculadora de combustivel</title>
+</head>
+<body>
+    <div class="container">
+        <img src="img/logo_combustivel.png" alt="logo do posto" title="logo do posto" class="logo">
+        <h1 title="Calculadora de Custo do Consumo de combustivel">Custo da viagem</h1>
+        
+        <form id="formCalc">
+            <label for="distancia">Distancia (Km)</label>
+            <input type="number" id="distancia" step="0.1" required>
+
+            <label for="consumo">Consumo do Carro (Km/L)</label>
+            <input type="number" id="consumo" step="0.01" required>
+
+            <label for="preço">Preço do combustivel (R$/L)</label>
+            <input type="number" id="preço" step="0.01" required>
+
+            <!-- submit = enviar informação -->
+            <button type="submit" class="calcular" onclick=litrosNecessarios()>Calcular</button> 
+
+            <!-- reset = apagar informação -->
+            <button type="reset" class="limpar">Limpar</button>
+        </form>
+
+        <h2>Resultado</h2>
+        <p id="resultado"></p>
+    </div>
+
+<!-- 
+    so precisa chamar o main.js porque a funçao de calcularIMC() foi importada no main
+    usar o type module  -->
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
